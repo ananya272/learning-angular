@@ -1,0 +1,6 @@
+{
+  "users": [
+    { "id": 1, "name": "Ananya", "city": "Gurgaon" },
+    { "id": 2, "name": "Sam", "city": "Delhi" }
+  ]
+}

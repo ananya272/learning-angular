@@ -1,0 +1,97 @@
+/* .title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.todo-container {
+  width: 400px;
+  margin: auto;
+  background: #f7f7f7;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.add-btn {
+  background: #007bff;
+  border: none;
+  padding: 10px 16px;
+  font-size: 16px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #0056b3;
+}
+
+.task-box {
+  margin-top: 10px;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border-left: 5px solid #007bff;
+}
+
+.task-id {
+  color: #555;
+  font-weight: bold;
+}
+
+.task-name {
+  flex: 1;
+  margin-left: 12px;
+  font-size: 17px;
+}
+
+.delete-btn {
+  background-color: #ff4d4d;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background-color: #cc0000;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+} */
+.task-list{
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+}
+.error{
+  color: red;
+}
